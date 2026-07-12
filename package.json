@@ -1,0 +1,12 @@
+{
+  "name": "github-token",
+  "version": "1.0.0",
+  "description": "Trigger a GitHub Actions workflow via the API using a PAT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
